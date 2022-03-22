@@ -39,7 +39,8 @@ If you are installing the simulation server on the same machine as the session s
     - After performing the git clone, switch to the develop branch: `git checkout develop`.
     - Don't install any [optional dependency](https://github.com/cyberbotics/webots/wiki/Linux-Optional-Dependencies) unless you need them.
 9. Install docker: `sudo apt install docker.io` and follow the [post-installation instructions](https://docs.docker.com/engine/install/linux-postinstall/): `sudo usermod -aG docker $USER` and `newgrp docker`. You will also have to install the NVIDIA docker drivers as documented [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html). Docker is used by Webots to execute the robot controllers in a security sandbox, so that you can safely execute controller programs (in any programming language, even binaries) coming from the outside world.
-10. Optional: make the NVIDIA accelerated X server work also headless (with no screen connected):
+10. Install docker-compose: `pip install docker-compose`
+11. Optional: make the NVIDIA accelerated X server work also headless (with no screen connected):
     - `sudo nvidia-xconfig --allow-empty-initial-configuration`
 
 ## Setup
