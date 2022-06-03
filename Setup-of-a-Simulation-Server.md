@@ -120,3 +120,14 @@ To do that, you have to modify the configuration file of Webots (in `/$Home/.con
 FROM my_name/my_webots_repo:previous_webots_tag
 COPY /path_to_the_configuation_file/Webots-R202??.conf /root/.config/Cyberbotics/Webots-R202??.conf
 ```
+
+### Put the assets in the docker
+Webots (in the docker) will have to load the world first. To reduce this loading time, it is possible to put the assets directly in the docker such that Webots will not need to download them from the web.
+
+You can achieve that with the following Dockerfile:
+```
+FROM my_name/my_webots_repo:previous_webots_tag
+COPY path_to_your_assets_folder/assets /root/.cache/Cyberbotics/Webots/assets
+```
+
+For more informations about assets, see https://cyberbotics.com/doc/guide/installation-procedure?version=develop&tab-os=linux#asset-cache-download
