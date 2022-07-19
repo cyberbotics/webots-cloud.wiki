@@ -85,3 +85,4 @@ As a robotics teacher, I want to write a syllabus where my students can practice
 
 - [Hugging Face](https://huggingface.co), see for example the [CVPR2022 papers](https://huggingface.co/spaces/CVPR/CVPR2022_papers).
 - [CodeOcean](https://codeocean.com).
+- [URDF viewer/editor](https://jupyterlab-urdf.readthedocs.io/en/latest/lite/lab/): double-click on the robot.urdf to view it, right-click to edit it. 
