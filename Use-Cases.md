@@ -1,3 +1,5 @@
+# Use Cases
+
 ## 3D Object Designer
 
 As a researcher, I want to design a 3D object model for use in Webots and share it with my colleagues or the robotics community.
@@ -78,3 +80,8 @@ As a robotics teacher, I want to write a syllabus where my students can practice
 2. Add course content files, e.g., markdown files with images, videos, code snippets, etc. and link to specific simulations.
 3. Register the GitHub repository on webots.cloud.
 4. webots.cloud will automatically detect the markdown files for the course content and display them to browse the course and run the corresponding simulations.
+
+# Similar Tools
+
+- [Hugging Face](https://huggingface.co), see for example the [CVPR2022 papers](https://huggingface.co/spaces/CVPR/CVPR2022_papers).
+- [CodeOcean](https://codeocean.com)
